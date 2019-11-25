@@ -7,7 +7,7 @@
 ### jika Tampil Versi node js nya,langsung ketik "npm instal nativefier -g" tampa tanda kutip
 ### tunggu sebentar untuk Proses Pengistalan
 ### 5 jika semua sudah selesai kalian langsung buat aplikasi kalian dengan mengetik 
-### (nativefier --name  "Nama Aplikasi" "Link Aplikai") tampa tutup kurung
+### (nativefier --name  "Nama Aplikasi" "Link Website") tampa tutup kurung
    
 
 
